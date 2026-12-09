@@ -93,8 +93,6 @@ export DB_API_KEY=[your_deepbricks_api_key]
 
 ## Citation
 
-The BibTeX below is the original Google Scholar export.
-
 [Published paper](https://doi.org/10.1145/3744916.3773166) · [Google Scholar](https://scholar.google.com/scholar?q=%22EchoFuzz%3A+Empowering+Smart+Contract+Fuzzing+with+Large+Language+Models%22)
 
 ```bibtex

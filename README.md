@@ -93,15 +93,16 @@ export DB_API_KEY=[your_deepbricks_api_key]
 
 ## Citation
 
-If you use this work, please cite the [paper](https://doi.org/10.1145/3744916.3773166).
+The BibTeX below is the original Google Scholar export.
+
+[Published paper](https://doi.org/10.1145/3744916.3773166) · [Google Scholar](https://scholar.google.com/scholar?q=%22EchoFuzz%3A+Empowering+Smart+Contract+Fuzzing+with+Large+Language+Models%22)
 
 ```bibtex
 @inproceedings{li2026echofuzz,
-  title = {{EchoFuzz}: Empowering Smart Contract Fuzzing with Large Language Models},
-  author = {Li, Juanen and Qian, Peng and Li, Guanyan and Wang, Rui and Wang, Peixin and Tang, Zhiqing and Ma, Fuchen and Chen, Yuanliang and Zhang, Lun},
-  booktitle = {Proceedings of the 2026 IEEE/ACM 48th International Conference on Software Engineering},
-  year = {2026},
-  pages = {3246--3258},
-  doi = {10.1145/3744916.3773166}
+  title={EchoFuzz: Empowering Smart Contract Fuzzing with Large Language Models},
+  author={Li, Juanen and Qian, Peng and Li, Guanyan and Wang, Rui and Wang, Peixin and Tang, Zhiqing and Ma, Fuchen and Chen, Yuanliang and Zhang, Lun},
+  booktitle={Proceedings of the 2026 IEEE/ACM 48th International Conference on Software Engineering},
+  pages={3246--3258},
+  year={2026}
 }
 ```
